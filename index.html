@@ -1,0 +1,643 @@
+<html data-theme="dark"><head><title>Ivanna Vanina Travaini — Asesora en Políticas Públicas y Relaciones Institucionales</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sitio profesional de Ivanna Vanina Travaini. Asesora en políticas públicas, gobierno abierto, relaciones institucionales y cooperación internacional.">
+<meta name="author" content="Ivanna Vanina Travaini">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ivannatravaini.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ivannatravaini.netlify.app/">
+<meta property="og:title" content="Ivanna Vanina Travaini — Asesora en Políticas Públicas y Relaciones Institucionales">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@Ivanna_VT">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Inter:wght@300;400;500&amp;display=swap">
+
+<style>
+:root {
+  --bg:#F7F5F0; --bg-alt:#EDEAE3; --fg:#1A1916; --fg-mid:#4A4740;
+  --fg-soft:#8A857C; --accent:#2D5A8E; --accent-warm:#B8860B;
+  --rule:#C8C3BA; --card-bg:#FFFFFF;
+  --font-display:'Cormorant Garamond',Georgia,serif;
+  --font-body:'Inter',system-ui,sans-serif;
+  --max-w:1100px; --col-gap:clamp(1.5rem,4vw,3rem);
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1829;--bg-alt:#132035;--fg:#E8EDF5;--fg-mid:#A8B4C8;
+  --fg-soft:#5A6E88;--accent:#6AABDC;--accent-warm:#D4A017;
+  --rule:#1E3050;--card-bg:#132035;color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0C1829;--bg-alt:#132035;--fg:#E8EDF5;--fg-mid:#A8B4C8;
+  --fg-soft:#5A6E88;--accent:#6AABDC;--accent-warm:#D4A017;
+  --rule:#1E3050;--card-bg:#132035;color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:var(--font-body);font-weight:400;background:var(--bg);color:var(--fg);font-size:1.05rem;line-height:1.7;padding-inline:clamp(1rem,5vw,2rem);padding-bottom:5rem;}
+
+/* theme btn */
+.theme-btn{position:fixed;top:1.25rem;right:1.25rem;z-index:100;background:var(--card-bg);border:1px solid var(--rule);color:var(--fg-mid);border-radius:50%;width:2.25rem;height:2.25rem;font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color .2s;}
+.theme-btn:hover{border-color:var(--accent);}
+
+/* masthead */
+.masthead{max-width:var(--max-w);margin:0 auto;padding-block:3rem 0;border-bottom:3px solid var(--fg);display:grid;grid-template-columns:1fr auto;align-items:end;gap:1rem;}
+.masthead-eyebrow{font-family:var(--font-body);font-size:.7rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-soft);margin-bottom:.75rem;}
+.masthead h1{font-family:var(--font-display);font-weight:400;font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.05;letter-spacing:.01em;white-space:nowrap;}
+.masthead-meta{text-align:right;font-size:.75rem;color:var(--fg-soft);letter-spacing:.05em;line-height:1.8;padding-bottom:.25rem;}
+.masthead-bajada{max-width:var(--max-w);margin:0 auto;padding-block:.7rem .85rem;display:flex;flex-wrap:wrap;gap:.4rem .1rem;align-items:center;border-bottom:1px solid var(--rule);}
+.bajada-item{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-mid);}
+.bajada-sep{font-size:.72rem;color:var(--rule);padding-inline:.5rem;user-select:none;}
+
+/* nav */
+nav{max-width:var(--max-w);margin:0 auto;padding-block:.85rem;display:flex;gap:clamp(.75rem,2vw,2rem);flex-wrap:wrap;border-bottom:1px solid var(--rule);}
+nav a{font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-mid);text-decoration:none;transition:color .2s;}
+nav a:hover{color:var(--accent);}
+
+/* sections */
+section{max-width:var(--max-w);margin:0 auto;padding-block:3rem;border-bottom:1px solid var(--rule);}
+section:last-of-type{border-bottom:none;}
+.section-label{font-size:.68rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem;}
+.section-label::after{content:'';flex:1;height:1px;background:var(--rule);}
+
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:2fr 1fr;gap:var(--col-gap);align-items:start;}
+.sobre-grid h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.5rem,3.5vw,2.2rem);line-height:1.2;margin-bottom:1.25rem;text-wrap:balance;}
+.sobre-grid p{color:var(--fg-mid);margin-bottom:.9rem;font-size:.97rem;}
+.sobre-aside{display:flex;flex-direction:column;gap:1.25rem;padding-top:.5rem;}
+.dato{border-left:2px solid var(--accent);padding-left:1rem;}
+.dato-label{font-size:.67rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--fg-soft);margin-bottom:.2rem;}
+.dato-val{font-family:var(--font-display);font-size:1.05rem;line-height:1.35;color:var(--fg);}
+
+/* areas */
+.areas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
+.area-card{background:var(--card-bg);border:1px solid var(--rule);padding:1.5rem;position:relative;transition:border-color .2s;}
+.area-card:hover{border-color:var(--accent);}
+.area-num{font-family:var(--font-display);font-size:3.5rem;font-weight:300;color:var(--rule);line-height:1;margin-bottom:.75rem;font-variant-numeric:tabular-nums;}
+.area-card h3{font-family:var(--font-display);font-weight:600;font-size:1.15rem;margin-bottom:.6rem;color:var(--fg);}
+.area-card p{font-size:.85rem;color:var(--fg-mid);line-height:1.6;}
+.area-tag{display:inline-block;margin-top:1rem;font-size:.65rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:.2rem .5rem;}
+
+/* publicaciones */
+.pub-list{display:flex;flex-direction:column;gap:0;}
+.pub-item{display:grid;grid-template-columns:auto 1fr auto;gap:1.5rem;align-items:start;padding-block:1.35rem;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit;transition:background .15s;}
+.pub-item:last-child{border-bottom:none;}
+.pub-item:hover .pub-title{color:var(--accent);}
+.pub-date{font-variant-numeric:tabular-nums;font-size:.75rem;color:var(--fg-soft);padding-top:.15rem;min-width:5.5rem;line-height:1.4;}
+.pub-tag-badge{font-size:.6rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-warm);display:block;margin-top:.25rem;}
+.pub-title{font-family:var(--font-display);font-size:clamp(1rem,2vw,1.2rem);font-weight:400;line-height:1.3;margin-bottom:.3rem;transition:color .2s;}
+.pub-excerpt{font-size:.82rem;color:var(--fg-mid);line-height:1.55;}
+.pub-arrow{font-size:1rem;color:var(--fg-soft);padding-top:.2rem;transition:color .2s,transform .2s;}
+.pub-item:hover .pub-arrow{color:var(--accent);transform:translateX(3px);}
+
+/* monitor */
+.monitor-intro{display:grid;grid-template-columns:2fr 1fr;gap:var(--col-gap);align-items:start;}
+.monitor-intro h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin-bottom:1rem;}
+.monitor-intro p{color:var(--fg-mid);font-size:.97rem;margin-bottom:.9rem;}
+.monitor-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.monitor-tab{font-size:.7rem;font-weight:500;letter-spacing:.09em;text-transform:uppercase;border:1px solid var(--accent);color:var(--accent);padding:.25rem .65rem;}
+.monitor-aside{display:flex;flex-direction:column;gap:1.25rem;}
+.monitor-cta{display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;padding:.55rem 1.25rem;background:var(--accent);color:var(--bg);font-size:.75rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:opacity .2s;}
+.monitor-cta:hover{opacity:.85;}
+
+/* trayectoria */
+.tray-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--col-gap);}
+.tray-col h3{font-family:var(--font-display);font-weight:600;font-size:1.1rem;margin-bottom:1.25rem;color:var(--fg);}
+.tray-item{display:flex;gap:1rem;margin-bottom:1.25rem;}
+.tray-year{font-size:.72rem;font-weight:500;color:var(--fg-soft);font-variant-numeric:tabular-nums;letter-spacing:.05em;min-width:3.5rem;padding-top:.15rem;line-height:1.4;}
+.tray-text strong{display:block;font-size:.9rem;font-weight:500;color:var(--fg);margin-bottom:.15rem;}
+.tray-text span{font-size:.82rem;color:var(--fg-mid);}
+
+/* blog */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:var(--col-gap);margin-top:2rem;}
+.blog-card{background:var(--card-bg);border:1px solid var(--rule);border-radius:3px;padding:1.5rem;display:flex;flex-direction:column;gap:.6rem;text-decoration:none;color:inherit;transition:border-color .2s;}
+.blog-card:hover{border-color:var(--accent);}
+.blog-card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--fg-soft);text-transform:uppercase;letter-spacing:.06em;}
+.blog-tag{background:var(--bg-alt);color:var(--accent);padding:.1em .55em;border-radius:2px;font-size:.72rem;font-weight:500;}
+.blog-card h3{font-family:var(--font-display);font-size:1.2rem;font-weight:400;line-height:1.3;color:var(--fg);margin:0;}
+.blog-card p{font-size:.9rem;color:var(--fg-mid);line-height:1.6;margin:0;flex:1;}
+.blog-card .read-more{font-size:.8rem;color:var(--accent);font-weight:500;margin-top:.4rem;}
+.blog-archive{margin-top:2.5rem;border-top:1px solid var(--rule);padding-top:1.8rem;}
+.blog-archive h3{font-family:var(--font-display);font-size:1.1rem;font-weight:400;color:var(--fg-mid);margin:0 0 1rem;}
+.archive-years{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;}
+.archive-year h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-soft);font-family:var(--font-body);margin:0 0 .5rem;font-weight:500;}
+.archive-year ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.3rem;}
+.archive-year ul li a{font-size:.88rem;color:var(--fg-mid);text-decoration:none;line-height:1.4;}
+.archive-year ul li a:hover{color:var(--accent);}
+
+/* footer */
+footer{max-width:var(--max-w);margin:0 auto;padding-block:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;border-top:3px solid var(--fg);}
+footer p{font-size:.72rem;color:var(--fg-soft);letter-spacing:.04em;}
+footer a{color:var(--fg-soft);text-decoration:none;}
+footer a:hover{color:var(--accent);}
+
+/* cta bar */
+.cta-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:200;
+  background:var(--card-bg);border-top:1px solid var(--rule);
+  padding:.65rem clamp(1rem,5vw,2rem);
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;
+}
+.cta-bar-title{font-family:var(--font-display);font-weight:300;font-size:1.1rem;color:var(--fg);white-space:nowrap;}
+.cta-bar-title em{font-style:italic;color:var(--fg-mid);}
+.cta-bar-links{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;}
+.cta-bar-link{display:flex;align-items:center;gap:.5rem;padding:.4rem .85rem;background:var(--bg-alt);border:1px solid var(--rule);text-decoration:none;color:var(--fg-mid);font-size:.72rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;transition:border-color .2s,color .2s;}
+.cta-bar-link:hover{border-color:var(--accent);color:var(--fg);}
+.cta-bar-link .cl-icon{font-size:.85rem;}
+
+/* responsive */
+@media(max-width:680px){
+  .masthead{grid-template-columns:1fr;padding-bottom:1.25rem;}
+  .masthead-meta{text-align:left;}
+  .sobre-grid,.monitor-intro{grid-template-columns:1fr;}
+  .tray-grid{grid-template-columns:1fr;}
+  .pub-item{grid-template-columns:1fr;gap:.4rem;}
+  .pub-date{min-width:auto;}
+  .pub-arrow{display:none;}
+  .cta-bar-title{display:none;}
+}
+@media(max-width:450px){
+  .areas-grid{grid-template-columns:1fr 1fr;}
+  .masthead h1{white-space:normal;}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;}}
+/* Adaptación a pantallas pequeñas sin alterar la presentación de escritorio. */
+html{ -webkit-text-size-adjust:100%; }
+img,video,iframe{max-width:100%;}
+.masthead>*,.sobre-grid>*,.monitor-intro>*,.tray-grid>*,.areas-grid>*,.pub-item>*,.blog-grid>*{min-width:0;}
+.blog-grid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;}
+@media(max-width:1000px){
+  .masthead{grid-template-columns:1fr;}
+  .masthead h1{white-space:normal;overflow-wrap:break-word;}
+  .masthead-meta{text-align:left;}
+  .areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:680px){
+  body{font-size:1rem;padding-bottom:0;}
+  .masthead{padding-top:4.5rem;gap:.75rem;}
+  .masthead h1{font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.08;}
+  .masthead-eyebrow{font-size:.65rem;letter-spacing:.12em;}
+  .masthead-bajada{display:block;}
+  .bajada-item{display:block;padding-block:.2rem;line-height:1.6;}
+  .bajada-sep{display:none;}
+  nav{gap:.15rem 1rem;padding-block:.5rem;}
+  nav a{display:flex;align-items:center;min-height:44px;max-width:100%;font-size:.7rem;letter-spacing:.07em;}
+  section{padding-block:2rem;}
+  .section-label{letter-spacing:.13em;}
+  .areas-grid{gap:.75rem;}
+  .area-card,.blog-card{padding:1rem;}
+  .blog-card-meta{flex-wrap:wrap;}
+  .archive-year{max-width:100%;}
+  .archive-year a,.sobre-grid p,.tray-text,.area-card,.blog-card{overflow-wrap:anywhere;}
+  .cta-bar{position:static;margin-inline:calc(-1 * clamp(1rem,5vw,2rem));padding:1rem;gap:.5rem;}
+  .cta-bar-links{width:100%;gap:.5rem;}
+  .cta-bar-link{min-height:44px;max-width:100%;font-size:.65rem;letter-spacing:.03em;overflow-wrap:anywhere;}
+  .theme-btn{width:44px;height:44px;top:.75rem;right:.75rem;}
+}
+@media(max-width:380px){
+  .areas-grid{grid-template-columns:1fr;}
+  .cta-bar-links{display:grid;grid-template-columns:1fr;}
+}
+</style>
+
+</head><body><button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">☀</button>
+
+<header>
+  <div class="masthead">
+    <div>
+      <p class="masthead-eyebrow">Políticas Públicas · Gobierno · Buenos Aires</p>
+      <h1>Ivanna Vanina Travaini</h1>
+    </div>
+    <div class="masthead-meta">
+      Lic. Ciencia Política<br>
+      UBA — 1999<br>
+      Mag. Políticas Públicas<br>
+      UTDT — 2005
+    </div>
+  </div>
+  <!-- CAMBIO 1: bajada en español -->
+  <div class="masthead-bajada">
+    <span class="bajada-item">Asesora en Políticas Públicas y Relaciones Institucionales</span>
+    <span class="bajada-sep">·</span>
+    <span class="bajada-item">Gobierno Abierto</span>
+    <span class="bajada-sep">·</span>
+    <span class="bajada-item">Cooperación Internacional</span>
+  </div>
+  <nav>
+    <a href="#sobre">Sobre mí</a>
+    <a href="https://monitor-ar-ivannavt.netlify.app/" target="_blank" rel="noopener">Datos y Opinión Pública</a>
+    <a href="#publicaciones">Publicaciones</a>
+    <a href="#monitor">Monitor AR</a>
+    <a href="https://monitor-ar-ivannavt.netlify.app/monitor_leg.html" target="_blank" rel="noopener noreferrer">Monitor LEG</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#areas">Áreas</a>
+    <a href="#blog">Blog</a>
+  </nav>
+</header>
+
+<section id="sobre">
+  <div class="section-label">Sobre mí</div>
+  <div class="sobre-grid">
+    <div>
+      <!-- CAMBIO 2: tagline actualizado -->
+      <h2>Investigación aplicada, análisis institucional y gestión pública</h2>
+      <!-- CAMBIO 2: texto actualizado -->
+      <p>Más de 25 años articulando <strong>investigación aplicada</strong> en centros académicos y think tanks (UTDT–PNUD, CAPP–BID, Fundación PENT, Fundación EU-LAC), <strong>gestión en el sector público</strong> —Ciudad de Buenos Aires, Provincia de Buenos Aires y Municipio de San Isidro— y <strong>docencia universitaria de grado y posgrado</strong> (UTDT, FLACSO, Universidad de Palermo).</p>
+      <p>Mi formación combina la ciencia política con la economía del sector público, la regulación y las relaciones intergubernamentales. Ese cruce me permite leer los problemas con rigor analítico y evaluar la viabilidad política e institucional de las soluciones.</p>
+      <p>Coordiné redes académicas internacionales en el marco del Programa ALFA III de la Unión Europea (22 universidades de 17 países) y el Centro de Excelencia Jean Monnet. Formación complementaria en análisis de datos sociales con R y Python.</p>
+      <p>En este espacio analizo la intersección entre instituciones, datos y decisión política.</p>
+    </div>
+    <aside class="sobre-aside">
+      <div class="dato">
+        <div class="dato-label">Cargo actual</div>
+        <div class="dato-val">Asesora, Unidad Ministro<br>Ministerio de Hacienda y Finanzas · GCBA</div>
+      </div>
+      <div class="dato">
+        <div class="dato-label">También</div>
+        <div class="dato-val">Asesora, Subsecretaría de Gobierno<br>Municipalidad de San Isidro</div>
+      </div>
+      <div class="dato">
+        <div class="dato-label">Sede</div>
+        <div class="dato-val">Buenos Aires, Argentina</div>
+      </div>
+      <!-- CAMBIO 4: reemplazado "En este sitio desde" por modalidad -->
+      <div class="dato">
+        <div class="dato-label">Modalidad</div>
+        <div class="dato-val">Consultoría · Asesoría · Investigación por proyecto</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="publicaciones">
+  <div class="section-label">Publicaciones seleccionadas</div>
+  <div class="pub-list">
+    <a class="pub-item" href="https://ivannatravani.wordpress.com/2022/07/25/ni-se-puede-ni-se-debe/" target="_blank" rel="noopener">
+      <div class="pub-date">Jul 2022<span class="pub-tag-badge">Fiscal</span></div>
+      <div><div class="pub-title">¿Ni se puede ni se debe?</div><div class="pub-excerpt">Reflexiones sobre la reforma del federalismo fiscal argentino: coparticipación, coeficientes y las razones por las que el debate es tan difícil de cerrar.</div></div>
+      <div class="pub-arrow">→</div>
+    </a>
+    <a class="pub-item" href="https://ivannatravani.wordpress.com/2022/10/20/reforma-electoral-es-calidad-de-la-representacion/" target="_blank" rel="noopener">
+      <div class="pub-date">Oct 2022<span class="pub-tag-badge">Gobierno</span></div>
+      <div><div class="pub-title">Reforma Electoral: ¿es calidad de la representación?</div><div class="pub-excerpt">Una reforma que favorezca a los partidos tradicionales no tendrá el apoyo de los minoritarios. Ideas persistentes para problemas que no se van.</div></div>
+      <div class="pub-arrow">→</div>
+    </a>
+    <a class="pub-item" href="https://ivannatravani.wordpress.com/2022/10/10/que-significa-ser-un-lider-en-el-estado-incompetencia-merito-recursoshumanos/" target="_blank" rel="noopener">
+      <div class="pub-date">Oct 2022<span class="pub-tag-badge">Gestión</span></div>
+      <div><div class="pub-title">¿Qué significa ser un líder en el Estado?</div><div class="pub-excerpt">El Principio de Peter aplicado al sector público argentino: sobre la promoción de la incompetencia y el mérito que no alcanza.</div></div>
+      <div class="pub-arrow">→</div>
+    </a>
+    <a class="pub-item" href="https://ivannatravani.wordpress.com/2022/08/22/por-que-el-acceso-a-servicios-financieros-es-vital-para-el-desarrollo-global/" target="_blank" rel="noopener">
+      <div class="pub-date">Ago 2022<span class="pub-tag-badge">Género</span></div>
+      <div><div class="pub-title">¿Por qué el acceso a servicios financieros es vital para el desarrollo global?</div><div class="pub-excerpt">La revolución digital y la reducción de brechas de género en el acceso a cuentas: datos del Global Findex 2021 para América Latina.</div></div>
+      <div class="pub-arrow">→</div>
+    </a>
+    <a class="pub-item" href="https://ivannatravani.wordpress.com/2023/11/10/acuerdos-comerciales-internacionales-reflexiones/" target="_blank" rel="noopener">
+      <div class="pub-date">Nov 2023<span class="pub-tag-badge">Comercio</span></div>
+      <div><div class="pub-title">Acuerdos comerciales internacionales. Reflexiones</div><div class="pub-excerpt">Relectura de Berlinski y Stancanelli: ideas sobre política comercial argentina que siguen siendo pertinentes.</div></div>
+      <div class="pub-arrow">→</div>
+    </a>
+  </div>
+</section>
+
+
+<section id="trayectoria">
+  <div class="section-label">Trayectoria</div>
+  <div class="tray-grid">
+    <div class="tray-col">
+      <h3>Gestión pública</h3>
+      <div class="tray-item"><div class="tray-year">2024 —<br>hoy</div><div class="tray-text"><strong>Asesora, Subsecretaría de Gobierno</strong><span>Municipalidad de San Isidro</span></div></div>
+      <div class="tray-item"><div class="tray-year">2016 —<br>hoy</div><div class="tray-text"><strong>Asesora, Unidad Ministro</strong><span>Ministerio de Hacienda y Finanzas · GCBA — Relacionamiento institucional y enlace interministerial</span></div></div>
+      <div class="tray-item"><div class="tray-year">2007 —<br>2010</div><div class="tray-text"><strong>Consultora, Jefatura de Gabinete</strong><span>Provincia de Buenos Aires / PNUD — Modernización del Estado y relaciones interjurisdiccionales</span></div></div>
+      <div class="tray-item"><div class="tray-year">2007</div><div class="tray-text"><strong>Consultora</strong><span>Poliarquía Consultores — Opinión pública y análisis político</span></div></div>
+    </div>
+    <div class="tray-col">
+      <h3>Docencia e Investigación</h3>
+      <div class="tray-item"><div class="tray-year">2010 —<br>2013</div><div class="tray-text"><strong>Jean Monnet Centre of Excellence</strong><span>Università di Bologna (Buenos Aires) — Cooperación académica UE–AL; Programa VertebrALCUE ALFA III (22 universidades, 17 países)</span></div></div>
+      <div class="tray-item"><div class="tray-year">2013 —<br>2019</div><div class="tray-text"><strong>Docente e investigadora</strong><span>FLACSO Argentina — Posgrado en Ciencia Política y Políticas Públicas</span></div></div>
+      <div class="tray-item"><div class="tray-year">2016 —<br>2019</div><div class="tray-text"><strong>Docente</strong><span>Universidad de Palermo — Grado y posgrado</span></div></div>
+      <div class="tray-item"><div class="tray-year">1999 —<br>2011</div><div class="tray-text"><strong>Docente e investigadora</strong><span>Universidad Torcuato Di Tella / PNUD — Grado, posgrado e investigación aplicada</span></div></div>
+    </div>
+    <div class="tray-col">
+      <h3>Formación</h3>
+      <div class="tray-item"><div class="tray-year">2022</div><div class="tray-text"><strong>Análisis de datos con R y Python</strong><span>UTDT / FLACSO — Formación complementaria en métodos cuantitativos y ciencia de datos sociales</span></div></div>
+      <div class="tray-item"><div class="tray-year">2005</div><div class="tray-text"><strong>Magíster en Políticas Públicas</strong><span>Universidad Torcuato Di Tella — Economía del sector público, regulación y privatizaciones</span></div></div>
+      <div class="tray-item"><div class="tray-year">1999</div><div class="tray-text"><strong>Licenciada en Ciencia Política</strong><span>Universidad de Buenos Aires</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMBIO 3: "Honrá tu Flow" movido al archivo, primer card es Nov 2023 -->
+<section id="blog">
+  <div class="section-label">Blog &amp; Reflexiones</div>
+  <div class="blog-grid"><a class="blog-card" href="https://ivannatravani.wordpress.com/2026/10/17/el-mar-y-las-profundidades-de-uno-mismo/" target="_blank" rel="noopener noreferrer"><div class="blog-card-meta"><span class="blog-tag">#FeelingMedia</span><time datetime="2026-10-17T03:46:05.000Z">oct 2026</time></div><h3>El mar y las profundidades de uno mismo</h3><p>Siempre he sentido que el mar posee algo que trasciende su belleza. En su inmensidad, en el movimiento incesante de sus aguas y en aquello que permanece oculto bajo la superficie, encuentro una…</p><span class="read-more">Leer →</span></a><a class="blog-card" href="https://ivannatravani.wordpress.com/2024/06/23/reflexion-tomada-prestada-fragmentaria/" target="_blank" rel="noopener noreferrer"><div class="blog-card-meta"><span class="blog-tag">#Creative</span><time datetime="2024-06-23T18:36:46.000Z">jun 2024</time></div><h3>#Reflexión tomada prestada #Fragmentaria</h3><p>Honra tu Flow por RoiDejar ir para dejar venir Leer en Substack Y para cerrar nos recuerda que: Sos extremadamente increíble, que hay personas a las que le importas y mucho. Que podes cambiar lo…</p><span class="read-more">Leer →</span></a><a class="blog-card" href="https://ivannatravani.wordpress.com/2023/11/10/acuerdos-comerciales-internacionales-reflexiones/" target="_blank" rel="noopener noreferrer"><div class="blog-card-meta"><span class="blog-tag">Blog</span><time datetime="2023-11-10T12:33:01.000Z">nov 2023</time></div><h3>Acuerdos comerciales internacionales. Reflexiones</h3><p>Al volver a leer este gran libro, publicado ya varios años atrás me encontré con ideas aun muy vigentes y necesarias para comprender el impacto y reordenamiento a nivel global de las iniciativas…</p><span class="read-more">Leer →</span></a><a class="blog-card" href="https://ivannatravani.wordpress.com/2023/10/27/mujeres-liderazgos-proyectos-y-propositos/" target="_blank" rel="noopener noreferrer"><div class="blog-card-meta"><span class="blog-tag">Blog</span><time datetime="2023-10-27T16:25:05.000Z">oct 2023</time></div><h3>Mujeres, liderazgos, proyectos y propósitos</h3><p>Mujeres con propósitos.Mujeres con proyectos.Mujeres inmensas.@fnfargentina gracias por liderar espacios de diálogo, crecimiento y aprendizaje interdisciplinario e intergeneracional. ¡Mucho por…</p><span class="read-more">Leer →</span></a><a class="blog-card" href="https://ivannatravani.wordpress.com/2023/10/27/615/" target="_blank" rel="noopener noreferrer"><div class="blog-card-meta"><span class="blog-tag">Blog</span><time datetime="2023-10-27T16:19:13.000Z">oct 2023</time></div><h3>Masculinidades saludables + ONU</h3><p>Gracias #ONUArgentina por la invitación al taller sobre “Masculinidades saludables: su impacto en la publicidad y las marcas”. Fue una excelente oportunidad para escuchar las experiencias…</p><span class="read-more">Leer →</span></a><a class="blog-card" href="https://ivannatravani.wordpress.com/2022/10/20/reforma-electoral-es-calidad-de-la-representacion/" target="_blank" rel="noopener noreferrer"><div class="blog-card-meta"><span class="blog-tag">formacion</span><time datetime="2022-10-20T21:52:12.000Z">oct 2022</time></div><h3>Reforma Electoral ¿es calidad de la representación?</h3><p>Algunas viejas ideas para abordar problemática persistentes. Ya en 2005, en una publicación realizada por Ernesto Calvo y Marcelo Escolar en #Aportes #PENT se debatía sobre la necesidad mejorar la…</p><span class="read-more">Leer →</span></a></div>
+  <div class="blog-archive">
+    <h3>Archivo de entradas anteriores</h3>
+    <div class="archive-years">
+      <div class="archive-year">
+        <h4>#Reflexiones</h4>
+        <ul>
+          <li><a href="https://ivannatravani.wordpress.com/2024/06/23/reflexion-tomada-prestada-fragmentaria/" target="_blank" rel="noopener">Honrá tu Flow — Reflexión tomada prestada</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/reflexiones/el-derecho-al-delirio/" target="_blank" rel="noopener">El derecho al delirio — Galeano</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/reflexiones/desiderata/" target="_blank" rel="noopener">#Desiderata</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/reflexiones/" target="_blank" rel="noopener">Todas las reflexiones →</a></li>
+        </ul>
+      </div>
+      <div class="archive-year">
+        <h4>2022 · Género</h4>
+        <ul>
+          <li><a href="https://ivannatravani.wordpress.com/2022/07/31/igualdad-posible-una-historia-en-la-region/" target="_blank" rel="noopener">Igualdad posible — Una historia en la región</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/2022/06/26/juana-manso/" target="_blank" rel="noopener">Juana Manso</a></li>
+        </ul>
+      </div>
+      <div class="archive-year">
+        <h4>2019 – 2020</h4>
+        <ul>
+          <li><a href="https://ivannatravani.wordpress.com/2020/10/30/winwin/" target="_blank" rel="noopener">#WinWin — Compras públicas e igualdad de género</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/2020/01/26/realdata/" target="_blank" rel="noopener">#RealData — Igualdad de género en datos</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/2019/12/30/sobre-spotlight-onu/" target="_blank" rel="noopener">Sobre #Spotlight — Eliminar la violencia contra las mujeres</a></li>
+        </ul>
+      </div>
+      <div class="archive-year">
+        <h4>2015 – 2018</h4>
+        <ul>
+          <li><a href="https://ivannatravani.wordpress.com/2018/12/21/viajeros-inmoviles/" target="_blank" rel="noopener">Viajeros Inmóviles</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/2016/11/07/activismo-politico-en-internet/" target="_blank" rel="noopener">Activismo Político en Internet</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/2015/12/07/clementina-la-primera-computadora-argentina/" target="_blank" rel="noopener">Clementina — primera computadora argentina</a></li>
+        </ul>
+      </div>
+      <div class="archive-year">
+        <h4>Ver todo</h4>
+        <ul>
+          <li><a href="https://ivannatravani.wordpress.com/" target="_blank" rel="noopener">Todas las entradas →</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/data/" target="_blank" rel="noopener">Sección #Data →</a></li>
+          <li><a href="https://ivannatravani.wordpress.com/socialmedia-feelingmedia/" target="_blank" rel="noopener">Sección #SocialMedia →</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="section-label">Áreas temáticas</div>
+  <div class="areas-grid">
+    <div class="area-card">
+      <div class="area-num">01</div>
+      <h3>Fiscal &amp; Federalismo</h3>
+      <p>Análisis de coparticipación, presupuesto subnacional y reforma fiscal. La distribución de recursos entre jurisdicciones como problema político y técnico.</p>
+      <span class="area-tag">#Data · #Fiscal</span>
+    </div>
+    <div class="area-card" id="datos">
+      <div class="area-num">02</div>
+      <h3>Datos y Opinión Pública</h3>
+      <p>Análisis de clima político, social listening y uso estratégico de datos en la gestión gubernamental. Métodos cuali-cuantitativos aplicados a la toma de decisiones.</p>
+      <span class="area-tag">#SocialMedia · #Data · #R · #Python</span>
+    </div>
+    <div class="area-card">
+      <div class="area-num">03</div>
+      <h3>Gobierno Abierto &amp; Gestión</h3>
+      <p>Reforma del Estado, transparencia activa, acceso a la información pública y mérito institucional. Cómo se toman —y cómo deberían tomarse— las decisiones públicas.</p>
+      <span class="area-tag">#GobiernoAbierto · #Reflexiones</span>
+    </div>
+    <div class="area-card">
+      <div class="area-num">04</div>
+      <h3>Cooperación Internacional</h3>
+      <p>Redes académicas UE–América Latina, programas de cooperación universitaria (ALFA III, Jean Monnet) y vinculación institucional con organismos internacionales.</p>
+      <span class="area-tag">#CooperaciónAcadémica · #UE-AL</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Ivanna Vanina Travaini · Buenos Aires, Argentina</p>
+  <p><a href="https://monitor-ar-ivannavt.netlify.app/" target="_blank" rel="noopener">Monitor AR ↗</a></p>
+</footer>
+
+<div class="cta-bar" role="complementary" aria-label="Contacto">
+  <div class="cta-bar-links">
+    <span class="cta-bar-link"><span class="cl-icon">✉</span> ivannatravaini@gmail.com</span>
+    <a class="cta-bar-link" href="https://linkedin.com/in/ivannatravaini" target="_blank" rel="noopener"><span class="cl-icon">in</span> LinkedIn</a>
+    <a class="cta-bar-link" href="https://twitter.com/Ivanna_VT" target="_blank" rel="noopener"><span class="cl-icon">𝕏</span> @Ivanna_VT</a>
+    <a class="cta-bar-link" href="https://ivannatravani.wordpress.com/" target="_blank" rel="noopener"><span class="cl-icon">✍</span> Blog</a>
+  </div>
+</div>
+
+<script>
+  const btn = document.getElementById('themeBtn');
+  const root = document.documentElement;
+  try {
+    const saved = localStorage.getItem('it-theme') || 'dark';
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? '☀' : '☽';
+  } catch(e) {
+    root.setAttribute('data-theme', 'dark');
+    btn.textContent = '☀';
+  }
+  btn.addEventListener('click', () => {
+    const current = root.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? '☀' : '☽';
+    try { localStorage.setItem('it-theme', next); } catch(e) {}
+  });
+</script>
+
+<script>
+// Consulta las entradas públicas sin cambiar los estilos de la página.
+(async function actualizarBlog() {
+  const grid = document.querySelector('#blog .blog-grid');
+  if (!grid) return;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 12000);
+  const texto = html => {
+    const doc = new DOMParser().parseFromString(String(html || ''), 'text/html');
+    doc.querySelectorAll('script,style,iframe').forEach(node => node.remove());
+    return (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+  };
+  const elemento = (tag, clase, contenido) => {
+    const node = document.createElement(tag);
+    if (clase) node.className = clase;
+    node.textContent = contenido;
+    return node;
+  };
+  try {
+    const endpoint = 'https://public-api.wordpress.com/rest/v1.1/sites/ivannatravani.wordpress.com/posts/?number=6&order_by=date&order=DESC&status=publish&fields=ID,title,URL,date,excerpt,categories';
+    const response = await fetch(endpoint, { signal: controller.signal, cache: 'no-store', credentials: 'omit' });
+    if (!response.ok) throw new Error('No se pudieron consultar las entradas');
+    const data = await response.json();
+    if (!Array.isArray(data.posts) || !data.posts.length) return;
+    const cards = document.createDocumentFragment();
+    for (const post of data.posts.slice(0, 6)) {
+      const url = new URL(post.URL);
+      const fecha = new Date(post.date);
+      if (url.protocol !== 'https:' || url.hostname !== 'ivannatravani.wordpress.com' || !Number.isFinite(fecha.getTime())) continue;
+      const card = document.createElement('a');
+      card.className = 'blog-card';
+      card.href = url.href;
+      card.target = '_blank';
+      card.rel = 'noopener noreferrer';
+      const meta = elemento('div', 'blog-card-meta', '');
+      const categorias = Object.values(post.categories || {});
+      const categoria = categorias.find(item => item.slug !== 'sin-categoria' && item.slug !== 'uncategorized');
+      meta.append(elemento('span', 'blog-tag', categoria ? texto(categoria.name) : 'Blog'));
+      const time = elemento('time', '', new Intl.DateTimeFormat('es-AR', { month: 'short', year: 'numeric', timeZone: 'America/Argentina/Buenos_Aires' }).format(fecha));
+      time.dateTime = fecha.toISOString();
+      meta.append(time);
+      const resumen = texto(post.excerpt);
+      const breve = resumen.length > 200 ? resumen.slice(0, 197).replace(/\s+\S*$/, '') + '…' : resumen;
+      card.append(meta, elemento('h3', '', texto(post.title) || 'Sin título'), elemento('p', '', breve), elemento('span', 'read-more', 'Leer →'));
+      cards.append(card);
+    }
+    if (cards.childElementCount) grid.replaceChildren(cards);
+  } catch (error) {
+    // Las tarjetas originales siguen disponibles si falla la conexión.
+    console.warn('Blog: se conserva el contenido disponible.', error);
+  } finally {
+    clearTimeout(timeout);
+  }
+})();
+
+</script>
+
+<script async="" src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="bcf7819b-f5cf-41ec-82d5-5053829eb599" data-app-host="app.netlify.com" data-account-tier="personal"></script>
+<iframe id="nl-badge-frame" title="Powered by Netlify" srcdoc="&lt;!doctype html&gt;&lt;html class=&quot;nl-narrow&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;color-scheme&quot; content=&quot;dark&quot;&gt;&lt;style&gt;
+    :root{--nl-vw:0px;--nl-vh:0px}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:transparent;overflow:hidden}
+    body{display:flex;align-items:flex-end;justify-content:flex-end;height:100vh;
+      padding:8px 18px 18px 8px;
+      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.5;color:#f4f9f9;-webkit-font-smoothing:antialiased}
+    .nl-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:10px;width:max-content;max-width:calc(var(--nl-vw,100vw) - 26px)}
+    button{font-family:inherit;cursor:pointer}
+    :focus-visible{outline:2px solid #32e6e2;outline-offset:2px;border-radius:6px}
+    .nl-icon-btn{position:relative;flex:none;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;border:1px solid transparent;background:transparent;color:#d5e3e6;transition:background .15s ease,color .15s ease}
+    .nl-icon-btn:hover{background:rgba(255,255,255,0.08);color:#f4f9f9}
+    .nl-tap::after{content:&quot;&quot;;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+      width:max(100%,44px);height:max(100%,44px)}
+    @keyframes nl-rise{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}}
+  
+      .nl-card{position:relative;display:none;width:min(340px,calc(var(--nl-vw,100vw) - 26px));max-height:calc(var(--nl-vh,100vh) - 84px);overflow-y:auto;background:linear-gradient(180deg,#132832 0%,#0e1e25 100%);border:1px solid rgba(255,255,255,0.09);border-radius:18px;padding:18px;transform-origin:bottom right;animation:nl-rise .3s cubic-bezier(.34,1.4,.4,1) both}
+      .nl-card.open{display:block}
+      .nl-card-close{position:absolute;top:10px;right:10px}
+      .nl-card h2{margin:0;padding-right:30px;font-size:16px;font-weight:750;letter-spacing:-0.015em;line-height:1.35}
+      .nl-card h2 em{font-style:normal;background:linear-gradient(90deg,#32e6e2,#4d7cfe,#9a6bff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+      .nl-card p{margin:8px 0 0;font-size:12.5px;color:#d5e3e6}
+      .nl-prompt{position:relative;margin-top:14px;background:#10222b;border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:10px 12px;transition:border-color .15s ease,box-shadow .15s ease}
+      .nl-prompt:focus-within{border-color:#05bdba;box-shadow:0 0 0 3px rgba(5,189,186,0.18)}
+      .nl-prompt textarea{display:block;width:100%;height:38px;resize:none;border:0;outline:none;background:transparent;color:#f4f9f9;font:inherit;font-size:13px;line-height:19px;padding:0 28px 0 0}
+      .nl-prompt textarea::placeholder{color:#a9bdc2}
+      .nl-send{position:absolute;right:9px;bottom:9px;width:24px;height:24px;flex:none;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:#05bdba;color:#02191b;transition:background .15s ease}
+      .nl-send:hover{background:#32e6e2}
+      @media (pointer: coarse){
+        .nl-prompt textarea{font-size:16px;line-height:21px;height:42px}
+      }
+      .nl-or{display:flex;align-items:center;gap:10px;margin:12px 0;font-size:10.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a9bdc2}
+      .nl-or::before,.nl-or::after{content:&quot;&quot;;flex:1;height:1px;background:rgba(255,255,255,0.09)}
+      .nl-drop{display:flex;align-items:center;justify-content:space-between;gap:6px;text-decoration:none;background:#1b3a45;border:1px solid rgba(255,255,255,0.09);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;color:#cfe0e3;transition:background .15s ease,color .15s ease,border-color .15s ease}
+      .nl-drop:hover{background:#224753;color:#f4f9f9;border-color:rgba(50,230,226,0.3)}
+      .nl-drop .nl-arrow{transition:transform .18s cubic-bezier(.34,1.4,.4,1)}
+      .nl-drop:hover .nl-arrow{transform:translateX(3px)}
+      .nl-badge{display:flex;align-items:center;gap:9px;white-space:nowrap;border:1px solid rgba(255,255,255,0.09);background:linear-gradient(180deg,#142b34,#0e1e25);color:#f4f9f9;border-radius:999px;padding:9px 14px 9px 11px;font-size:13px;font-weight:600;letter-spacing:0.01em;transition:border-color .2s ease}
+      .nl-badge:hover{border-color:rgba(50,230,226,0.26)}
+      .nl-hide{display:block;width:100%;margin-top:10px;border:0;background:transparent;color:#a9bdc2;font-size:11.5px;font-weight:600;padding:4px;border-radius:8px;transition:color .15s ease}
+      .nl-hide:hover{color:#d5e3e6;text-decoration:underline}
+      .nl-badge-label{color:#d5e3e6;font-weight:500}
+      .nl-badge-brand{font-weight:750}
+    &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+      &lt;div class=&quot;nl-wrap&quot;&gt;
+        &lt;section class=&quot;nl-card&quot; id=&quot;nl-card&quot; aria-label=&quot;Build your own site on Netlify&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;nl-icon-btn nl-tap nl-card-close&quot; id=&quot;nl-card-close&quot; aria-label=&quot;Close&quot;&gt;&lt;svg width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.9&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+          &lt;h2&gt;&lt;em&gt;Build your own site with Netlify&lt;/em&gt;&lt;/h2&gt;
+          &lt;p&gt;Describe what you want, and an AI agent designs, builds and deploys it in minutes.&lt;/p&gt;
+          &lt;form class=&quot;nl-prompt&quot; action=&quot;https://app.netlify.com/start&quot; method=&quot;get&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+            &lt;textarea name=&quot;prompt&quot; rows=&quot;2&quot; required maxlength=&quot;300&quot; autocomplete=&quot;off&quot;
+                      enterkeyhint=&quot;go&quot;
+                      placeholder=&quot;A shop for my handmade surfboards&amp;hellip;&quot;
+                      aria-label=&quot;Describe the site you want to build&quot;&gt;&lt;/textarea&gt;
+            &lt;button type=&quot;submit&quot; class=&quot;nl-send nl-tap&quot; aria-label=&quot;Build this site&quot;&gt;&lt;svg width=&quot;13&quot; height=&quot;13&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M8 12.75v-9.5M3.9 7.35 8 3.25l4.1 4.1&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_source&quot; value=&quot;netlify_badge&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_campaign&quot; value=&quot;loops&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_medium&quot; value=&quot;owned&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_content&quot; value=&quot;prompt&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_id&quot; value=&quot;bcf7819b-f5cf-41ec-82d5-5053829eb599&quot;&gt;
+            
+          &lt;/form&gt;
+          &lt;div class=&quot;nl-or&quot;&gt;&lt;span&gt;or&lt;/span&gt;&lt;/div&gt;
+          &lt;a class=&quot;nl-drop&quot; href=&quot;https://app.netlify.com/drop?utm_source=netlify_badge&amp;utm_campaign=loops&amp;utm_medium=owned&amp;utm_content=drop&amp;utm_id=bcf7819b-f5cf-41ec-82d5-5053829eb599&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+            &lt;span&gt;Drop a site you already have&lt;/span&gt;&lt;span class=&quot;nl-arrow&quot; aria-hidden=&quot;true&quot;&gt;&amp;rarr;&lt;/span&gt;
+          &lt;/a&gt;
+          &lt;button type=&quot;button&quot; class=&quot;nl-hide&quot; id=&quot;nl-hide&quot;&gt;Hide this badge&lt;/button&gt;
+        &lt;/section&gt;
+        &lt;button type=&quot;button&quot; class=&quot;nl-badge&quot; id=&quot;nl-badge&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;nl-card&quot;
+                aria-label=&quot;Powered by Netlify — build your own site&quot;&gt;
+          &lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 32 32&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot;&gt;
+    &lt;path fill=&quot;#fff&quot; d=&quot;M17.9922 18.3225H14.005L13.6746 17.9921V14.005L14.005 13.6746H17.9922L18.3226 14.005V17.9921L17.9922 18.3225Z&quot;/&gt;
+    &lt;g fill=&quot;#05BDBA&quot;&gt;
+      &lt;path d=&quot;M9.6958 24.3311H9.35705L7.6661 22.6401V22.3041L10.2511 19.7164L12.042 19.7191L12.2808 19.9552V21.7461L9.6958 24.3311Z&quot;/&gt;
+      &lt;path d=&quot;M7.6661 9.69576V9.35701L9.35705 7.66606H9.6958L12.2808 10.2511V12.0392L12.042 12.2808H10.2511L7.6661 9.69576Z&quot;/&gt;
+      &lt;path d=&quot;M10.0457 17.4369H0.205466L0 17.2314V14.7658L0.205466 14.5603H10.0457L10.2511 14.7658V17.2314L10.0457 17.4369Z&quot;/&gt;
+      &lt;path d=&quot;M31.7945 17.4369H21.9544L21.7489 17.2314V14.7658L21.9544 14.5603H31.7945L32 14.7658V17.2314L31.7945 17.4369Z&quot;/&gt;
+      &lt;path d=&quot;M14.5631 10.0456V2.66547L14.7686 2.46001H17.2343L17.4396 2.66547V10.0456L17.2343 10.2511H14.7686L14.5631 10.0456Z&quot;/&gt;
+      &lt;path d=&quot;M14.5631 29.3316V21.9515L14.7686 21.746H17.2343L17.4396 21.9515V29.3316L17.2343 29.5371H14.7686L14.5631 29.3316Z&quot;/&gt;
+    &lt;/g&gt;&lt;/svg&gt;
+          &lt;span&gt;&lt;span class=&quot;nl-badge-label&quot;&gt;Powered by&lt;/span&gt; &lt;span class=&quot;nl-badge-brand&quot;&gt;Netlify&lt;/span&gt;&lt;/span&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;script&gt;
+        
+    function nlSend(){
+      var wrap=document.querySelector('.nl-wrap'),boxes=[];
+      for(var i=0;i&lt;wrap.children.length;i++){
+        var c=wrap.children[i];
+        if(!c.offsetWidth||!c.offsetHeight)continue;
+        boxes.push({x:c.offsetLeft-wrap.offsetLeft+8,
+                    y:c.offsetTop-wrap.offsetTop+8,
+                    w:c.offsetWidth,h:c.offsetHeight});
+      }
+      parent.postMessage({nlHud:'resize',
+        width:wrap.offsetWidth+26,
+        height:wrap.offsetHeight+26,
+        boxes:boxes},'*');
+    }
+    function nlSendSoon(){requestAnimationFrame(nlSend);}
+    window.addEventListener('load',nlSend);
+    window.addEventListener('message',function(e){
+      if(e.source!==parent||!e.data||e.data.nlHud!=='viewport')return;
+      var s=document.documentElement.style;
+      s.setProperty('--nl-vw',e.data.w+'px');
+      s.setProperty('--nl-vh',e.data.h+'px');
+      document.documentElement.classList.toggle('nl-narrow',e.data.w&lt;600);
+      nlSendSoon();
+    });
+    var nlCoarse=window.matchMedia('(pointer: coarse)').matches;
+    function nlSubmit(form){
+      if(form.requestSubmit)return form.requestSubmit();
+      if(form.checkValidity&amp;&amp;!form.checkValidity())
+        return form.reportValidity&amp;&amp;form.reportValidity();
+      form.submit();
+    }
+  
+        var badge=document.getElementById('nl-badge'),card=document.getElementById('nl-card'),
+            box=card.querySelector('textarea');
+        function setOpen(open){
+          card.classList.toggle('open',open);
+          badge.setAttribute('aria-expanded',open?'true':'false');
+          nlSendSoon();
+          if(open&amp;&amp;!nlCoarse)box.focus();
+        }
+        box.addEventListener('keydown',function(e){
+          if(e.key==='Enter'&amp;&amp;!e.shiftKey){e.preventDefault();nlSubmit(box.form);}
+        });
+        badge.addEventListener('click',function(){setOpen(!card.classList.contains('open'));});
+        document.getElementById('nl-card-close').addEventListener('click',function(){setOpen(false);badge.focus();});
+        document.addEventListener('keydown',function(e){
+          if(e.key==='Escape'&amp;&amp;card.classList.contains('open')){setOpen(false);badge.focus();}
+        });
+        card.addEventListener('click',function(e){
+          if(e.target.closest('#nl-hide'))parent.postMessage({nlHud:'state',value:'hidden'},'*');
+        });
+      &lt;/script&gt;
+    &lt;/body&gt;&lt;/html&gt;" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: transparent; color-scheme: dark; z-index: 2147483645; width: 0px; height: 0px; clip-path: path(&quot;M 0 0 H -13 V -13 H 0 Z&quot;);" data-nl-ready="1"></iframe></body></html>"
+
+(captured at origin https://ivannatravaini.netlify.app
