@@ -471,7 +471,7 @@ const endpoint = 'https://public-api.wordpress.com/rest/v1.1/sites/69423019/post
     for (const post of data.posts.slice(0, 6)) {
       const url = new URL(post.URL);
       const fecha = new Date(post.date);
-      if (url.protocol !== 'https:' || url.hostname !== 'ivannatravani.wordpress.
+     
 if (url.protocol !== 'https:' || !['ivannatravani.wpcomstaging.com', 'ivannatravani.wordpress.com'].includes(url.hostname) || !Number.isFinite(fecha.getTime())) continue;
 
       const card = document.createElement('a');
